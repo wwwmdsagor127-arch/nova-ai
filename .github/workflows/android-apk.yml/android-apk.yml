@@ -23,8 +23,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project
-        run: |
-          unzip -o NOVA_AI_Full_Project.zip -d source
+        run: unzip -o NOVA_AI_Full_Project.zip -d source
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
